@@ -6,25 +6,25 @@ cask "agiler" do
     end
   end
 
-  version "1.3.1"
+  version "1.3.2"
 
   on_macos do
     on_arm do
-      sha256 "ae15c79b7bcbfa7077d4037da18b39247fb9ca4c433fd28f7773d17717eac499"
+      sha256 "f898b69df73e1baa75fcde64a680125f075550104bcc19874d92950a7a7a1b50"
       url "https://github.com/agilercloud/cli/releases/download/v#{version}/agiler_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "b90cd81f01bdc4bb503af4d276b5dc3e4ea79dfd3a8a947c8b40a48b21e7caf9"
+      sha256 "be7104b77fdc8e3d818f859c75673bbcef081fd068ac1ed46e000548c78eeb80"
       url "https://github.com/agilercloud/cli/releases/download/v#{version}/agiler_#{version}_darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "51b1dcf82c59612529fedf26b2008655f36b89f1814f88bc9322beb85afa1aec"
+      sha256 "87bf729546262dca024ecc9910ee53800563203a7055933580d8dbcf1661bd05"
       url "https://github.com/agilercloud/cli/releases/download/v#{version}/agiler_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "b6f983b54a52112b670be13ac17391dd339df307709ae6f7328f815f3d4befd7"
+      sha256 "5b1d5d68248d7886543e84a9bc3893e9a0db2294265b4e7d123f1ce9af91e7a6"
       url "https://github.com/agilercloud/cli/releases/download/v#{version}/agiler_#{version}_linux_x86_64.tar.gz"
     end
   end
